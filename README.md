@@ -25,11 +25,40 @@ Self-hosted identity checks for AI agents via MCP and REST.
 
 # FaceOnLive Face Recognition SDK for Windows — 1:N Face Identification & Liveness, On-Premise
 
+<!-- faceonlive-overview:start -->
+<p align="center">
+<img src="https://img.shields.io/badge/platform-Windows-7A5BC4?style=flat-square&logo=windows&logoColor=white" alt="badge">
+<img src="https://img.shields.io/badge/runs-100%25_offline-2A1E3D?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/liveness-passive-C0541A?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/by-FaceOnLive-EC8A3A?style=flat-square" alt="badge">
+</p>
+
+On-premise **face recognition server for Windows**: face detection, 1:1 verification, **1:N face identification** and passive **liveness detection** behind a simple REST API. It runs fully offline on your own machine.
+
+| | |
+| --- | --- |
+| **Platform** | Windows |
+| **Integration** | REST API · Python |
+| **Deployment** | On-premise server — your hardware, your network |
+| **Website** | [faceonlive.com](https://faceonlive.com) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+
+### Highlights
+
+- **Passive liveness detection** — one capture, no blinks or head turns; rejects photo, screen-replay and mask attacks
+- **Face recognition** — detection, 1:1 matching and 1:N identification against your own enrolled people
+- **Private by design** — offline, no cloud calls; biometric data stays on your device or server
+- **Production licensing** — license keys bound to your app id or machine code
+
+### Use cases
+
+eKYC and customer onboarding · access control and face attendance · visitor and workforce check-in · fraud prevention · presentation-attack detection.
+<!-- faceonlive-overview:end -->
+
 Jump: [Quick start](#quick-start) · [Get the runtime](#get-the-runtime) · [Start the API](#start-the-api) · [SDK License](#sdk-license) · [Try it](#try-it) · [1:N identification](#1n-identification) · [Setup on your own app](#setup-on-your-own-app) · [About SDK](#about-sdk)
 
 ## Quick start
 
-- [ ] Download the runtime from Releases and extract it into `lib\cpu\` — [Get the runtime](#get-the-runtime)
+- [ ] Download the runtime from [Releases](https://github.com/FaceOnLive/Face-Recognition-SDK-Windows/releases) and extract it into `lib\cpu\` — [Get the runtime](#get-the-runtime)
 - [ ] `pip install -r requirements.txt` then `run.bat` — API on **8092**
 - [ ] Copy the machine code from the terminal (or `GET /api/v1/license/device-id`)
 - [ ] Contact FaceOnLive for a license key → paste it at the prompt, or `POST /api/v1/license/activate`
@@ -71,10 +100,10 @@ You do **not** need a license to start the API. Product endpoints unlock after y
 
 ## Get the runtime
 
-`lib\cpu\` is empty on GitHub because the native libraries and model files are too large. Download the runtime archive from the Releases page and extract it **directly** into `lib\cpu\`. Expected layout:
+`lib\cpu\` is empty on GitHub because the native libraries and model files are too large. Download the runtime archive from the [Releases page](https://github.com/FaceOnLive/Face-Recognition-SDK-Windows/releases) and extract it **directly** into `lib\cpu\`. Expected layout:
 
 ```text
-Face-Recognition-Windows/
+Face-Recognition-SDK-Windows/
 └── lib/
     └── cpu/
         ├── FaceEngine.dll
